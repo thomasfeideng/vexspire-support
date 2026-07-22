@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Vexspire — Support</title>
+<meta name="description" content="Support and contact for Vexspire, the neon sci-fi card battler." />
+<style>
+  :root{
+    --cyan:#22d3ee; --purple:#a855f7; --gold:#fbbf24;
+    --text:#e9d5ff; --muted:#a78bca; --line:rgba(124,58,237,.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--text);
+    background:radial-gradient(ellipse 120% 80% at 50% -10%, #2a1066 0%, #1a0b3d 30%, #0a0420 62%, #04010f 100%) fixed;
+    min-height:100vh; line-height:1.6; padding:0 18px;
+  }
+  .wrap{max-width:680px;margin:0 auto;padding:56px 0 80px}
+  header{text-align:center;margin-bottom:44px}
+  .logo{
+    font-size:42px;font-weight:900;letter-spacing:4px;
+    background:linear-gradient(90deg,var(--cyan),var(--purple));
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+    text-shadow:0 0 30px rgba(168,85,247,.4);
+  }
+  .tag{color:var(--muted);font-size:14px;letter-spacing:1px;margin-top:6px}
+  .card{
+    background:linear-gradient(160deg,rgba(26,16,51,.7),rgba(13,8,32,.7));
+    border:1px solid var(--line);border-radius:18px;padding:28px 24px;margin-bottom:20px;
+    box-shadow:0 0 24px rgba(124,58,237,.12);
+  }
+  h2{font-size:18px;color:#fff;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+  h2 .i{font-size:20px}
+  p{color:var(--muted);font-size:15px;margin-bottom:10px}
+  a{color:var(--cyan);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .contact{text-align:center;padding:30px 24px}
+  .btn{
+    display:inline-block;margin-top:14px;padding:15px 30px;border-radius:9999px;font-weight:800;font-size:16px;letter-spacing:.5px;
+    background:linear-gradient(135deg,var(--cyan),#3b82f6);color:#04101a;box-shadow:0 0 18px rgba(34,211,238,.55);
+  }
+  .emailtext{margin-top:12px;font-size:13px;color:var(--muted)}
+  .emailtext a{font-weight:600}
+  details{border-top:1px solid var(--line);padding:14px 0}
+  details:first-of-type{border-top:none}
+  summary{cursor:pointer;font-weight:600;color:var(--text);font-size:15px;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::before{content:"\25B8";color:var(--purple);margin-right:10px;display:inline-block;transition:transform .2s}
+  details[open] summary::before{transform:rotate(90deg)}
+  details p{margin-top:10px;margin-bottom:0}
+  footer{text-align:center;color:#6a5f85;font-size:12.5px;margin-top:36px;line-height:1.8}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">VEXSPIRE</div>
+      <div class="tag">SUPPORT &amp; CONTACT</div>
+    </header>
+
+    <div class="card contact">
+      <h2 style="justify-content:center"><span class="i">&#128172;</span> Need help?</h2>
+      <p>Questions, bug reports, or ideas about Vexspire? Just send us an email describing your problem and we'll get back to you as soon as we can.</p>
+      <!-- =========================================================== -->
+      <!-- CHANGE the email in the TWO places below to your real email -->
+      <!-- =========================================================== -->
+      <a class="btn" href="mailto:thomas.apple.support@gmail.com">&#9993;&#65039; Email Us</a>
+      <div class="emailtext">or write to <a href="mailto:thomas.apple.support@gmail.com">thomas.apple.support@gmail.com</a></div>
+    </div>
+
+    <div class="card">
+      <h2><span class="i">&#10067;</span> Frequently asked</h2>
+      <details open>
+        <summary>Does Vexspire need an internet connection?</summary>
+        <p>No. Vexspire is fully playable offline &mdash; on a plane, in the subway, anywhere. Your progress is saved right on your device.</p>
+      </details>
+      <details>
+        <summary>Is my progress saved?</summary>
+        <p>Yes. Your collection, decks, levels, and rewards are stored on your device. You can also back up and restore your save from the in-game account menu.</p>
+      </details>
+      <details>
+        <summary>I lost my progress / got a new device. Can I restore it?</summary>
+        <p>Open the account menu in-game and use "Download save file" to back up, then "Load save file" on the new device to restore. If you're stuck, email us and we'll help.</p>
+      </details>
+      <details>
+        <summary>I found a bug. What should I include?</summary>
+        <p>Please tell us your device model, iOS version, and what you were doing when it happened. A screenshot helps a lot.</p>
+      </details>
+      <details>
+        <summary>How do I suggest a feature or new card?</summary>
+        <p>We read every email &mdash; send your idea our way. Community suggestions genuinely shape what we build next.</p>
+      </details>
+    </div>
+
+    <footer>
+      &copy; 2026 Vexspire. All rights reserved.<br />
+      Built with care for Commanders everywhere. &#9876;&#65039;
+    </footer>
+  </div>
+</body>
+</html>
